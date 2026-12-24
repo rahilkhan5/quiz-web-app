@@ -2,6 +2,8 @@
 
 A responsive Quiz Web Application built for the **CraftClash Tech Web Development Internship** (Project WD-001, December 2026 Cohort).
 
+**Live Demo:** https://rahilkhan5.github.io/quiz-web-app/
+
 ## Features
 
 - Start screen with quiz title, instructions and a Start Quiz button
