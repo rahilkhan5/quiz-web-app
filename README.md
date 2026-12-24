@@ -59,7 +59,14 @@ quiz-web-app/
 
 ## Screenshots
 
-Add screenshots of the Home/Start screen, Quiz screen and Results screen here before submission.
+### Start Screen
+![Start Screen](assets/images/start-screen.png)
+
+### Quiz Screen
+![Quiz Screen](assets/images/quiz-screen.png)
+
+### Results Screen
+![Results Screen](assets/images/results-screen.png)
 
 ## Author
 
