@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A responsive Quiz Web Application built with HTML5, CSS3 and Vanilla JavaScript." />
+  <title>Quiz Web Application</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div class="logo" aria-hidden="true">Q</div>
+      <div>
+        <p class="eyebrow">CraftClash Tech · Project WD-001</p>
+        <h1>Quiz Web Application</h1>
+      </div>
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <!-- Start Screen -->
+    <section id="startScreen" class="card screen active" aria-labelledby="startTitle">
+      <h2 id="startTitle">Test your knowledge</h2>
+      <p class="lead">Answer 10 multiple-choice questions about web development. You have 5 minutes. Select an answer, move through the questions, and see your score at the end.</p>
+      <ul class="rules">
+        <li><strong>10</strong><span>Questions</span></li>
+        <li><strong>4</strong><span>Options each</span></li>
+        <li><strong>5:00</strong><span>Minutes</span></li>
+        <li><strong>100%</strong><span>Responsive</span></li>
+      </ul>
+      <label class="name-field" for="playerName">Your name (optional)
+        <input id="playerName" type="text" placeholder="e.g. Rahil Khan" autocomplete="name" />
+      </label>
+      <button id="startBtn" class="btn btn-primary" type="button">Start Quiz</button>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="quizScreen" class="card screen" aria-labelledby="questionText" hidden>
+      <div class="quiz-top">
+        <p id="progressText" class="progress-text">Question 1 of 10</p>
+        <p id="timer" class="timer" role="timer" aria-label="Time remaining">05:00</p>
+      </div>
+      <div class="progress-bar" aria-hidden="true"><div id="progressFill"></div></div>
+      <p id="categoryText" class="category"></p>
+      <h2 id="questionText" class="question"></h2>
+      <div id="options" class="options" role="radiogroup" aria-label="Answer options"></div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <div class="quiz-actions">
+        <button id="prevBtn" class="btn btn-ghost" type="button">Previous</button>
+        <button id="nextBtn" class="btn btn-primary" type="button">Next</button>
+        <button id="submitBtn" class="btn btn-success" type="button" hidden>Submit Quiz</button>
+      </div>
+      <nav id="questionNav" class="question-nav" aria-label="Question navigation"></nav>
+    </section>
+
+    <!-- Results Screen -->
+    <section id="resultScreen" class="card screen" aria-labelledby="resultTitle" hidden>
+      <h2 id="resultTitle">Your Results</h2>
+      <p id="resultMessage" class="lead"></p>
+      <div class="score-circle" aria-label="Score percentage">
+        <span id="scorePercent">0%</span>
+        <small>Score</small>
+      </div>
+      <ul class="stats">
+        <li><strong id="totalQuestions">10</strong><span>Total</span></li>
+        <li><strong id="correctCount">0</strong><span>Correct</span></li>
+        <li><strong id="incorrectCount">0</strong><span>Incorrect</span></li>
+        <li><strong id="unansweredCount">0</strong><span>Unanswered</span></li>
+        <li><strong id="timeTaken">0:00</strong><span>Time taken</span></li>
+      </ul>
+      <h3>Answer Summary</h3>
+      <ol id="summaryList" class="summary"></ol>
+      <button id="restartBtn" class="btn btn-primary" type="button">Restart Quiz</button>
+    </section>
+
+    <footer class="app-footer">Built with HTML5 · CSS3 · Vanilla JavaScript</footer>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
